@@ -34,7 +34,7 @@ publication: "*American Indian Culture and Research Journal*"
 abstract: "This article introduces the REAL CARE framework, a community-driven approach to Indigenous data sovereignty and governance developed through the Rematriation Project, a collaboration involving Iñupiaq community members and academic partners. REAL—reclaim relevant data; engage community and values; authority to control; learn through data—emerged from the community’s interactions with the CARE principles and addresses the unique needs of Indigenous communities related to data. We argue that REAL CARE provides Indigenous communities with a framework to lead data initiatives, reclaim and generate knowledge on their own terms, and address community goals through culturally appropriate, actionable data strategies."
 
 # Summary. An optional shortened abstract.
-summary: "Learn how an Iñupiaq community localized the CARE principles for Indigenous Data Sovereignty and Governace as REAL CARE."
+summary: "Learn how an Iñupiaq community localized the CARE principles for Indigenous Data Sovereignty and Governance as REAL CARE."
 
 tags:
 - community-engaged research
