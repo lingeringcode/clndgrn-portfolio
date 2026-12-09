@@ -22,7 +22,7 @@ sections:
       # Show a call-to-action button under your biography? (optional)
       button:
         text: Download CV
-        url: 'assets/media/clindgrencv.pdf'
+        url: 'assets/media/Lindgren.CV.updated.pdf'
     design:
       css_class: light
       background:
